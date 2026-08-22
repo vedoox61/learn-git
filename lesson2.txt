@@ -1,0 +1,3 @@
+git is virsion control
+
+github is my repo online where i store my projects
